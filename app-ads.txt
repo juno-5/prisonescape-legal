@@ -3,7 +3,7 @@
 #   · Play 개발자 연락처 웹사이트 = https://prisonescape.app
 #   · App Store marketing/support URL = https://prisonescape.app (고객 지원 https://prisonescape.app/support/)
 # 그래서 이 파일은 반드시 https://prisonescape.app/app-ads.txt (사이트 루트)에 200 text/plain 으로 떠야 한다.
-#   호스팅: GitHub Pages, 저장소 juno-5/prisonescape-legal (main 루트).
+#   호스팅: GitHub Pages 저장소 juno-5/prisonescape-legal (main 루트) — prisonescape.app 은 그 앞의 CloudFront 가 서빙한다.
 # pub 번호는 AdMob 게시자 ID — 앱 ID ca-app-pub-5674466986829380~... 의 가운데 숫자다(MAYACREW 앱 공용 계정).
 # f08c47fec0942fa0 은 구글의 인증 기관 ID(고정값).
 # 아래 입찰 파트너(Magnite·Equativ·PubMatic·Unity·Pangle) 줄은 회사 앱 공용 계정이라 https://mallangball.com/app-ads.txt 와 같다

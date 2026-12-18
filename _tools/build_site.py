@@ -97,7 +97,7 @@ stores = (f'<a class="store store-ios" href="{IOS}">{DL}<span><small>{e(en["ui"]
           f'<a class="store store-play" href="{PLAY}">{DL}<span><small>{e(en["ui"]["google"])}</small><b>Google Play</b></span></a>')
 shots = ''.join(
     f'<figure class="shot"><figcaption class="cap disp"><span class="a" data-t>{e(a)}</span> <span class="b" data-t>{e(b)}</span></figcaption>'
-    f'<img src="/assets/shot-{i}-760.webp" srcset="/assets/shot-{i}-760.webp 760w, /assets/shot-{i}-1440.webp 1440w" '
+    f'<img src="assets/shot-{i}-760.webp" srcset="assets/shot-{i}-760.webp 760w, assets/shot-{i}-1440.webp 1440w" '
     f'sizes="(min-width: 900px) 700px, 88vw" width="1440" height="554" alt="{e(a + " " + b)}" loading="lazy" decoding="async"></figure>'
     for i, (a, b) in enumerate(en['caps'], 1))
 cards = ''.join(
@@ -108,7 +108,7 @@ notes = f'<h3>{e(en["notes"]["h"])}</h3><ul>{"".join(li(x) for x in en["notes"][
 hreflang = '\n'.join(f'<link rel="alternate" hreflang="{l}" href="https://prisonescape.app/?lang={l}">' for l in CODES) + \
     '\n<link rel="alternate" hreflang="x-default" href="https://prisonescape.app/">'
 options = ''.join(f'<option value="{l}" lang="{l}"{" selected" if l == "en" else ""}>{e(ui[l]["langName"])}</option>' for l in CODES)
-langlinks = ''.join(f'<a href="/?lang={l}" hreflang="{l}" lang="{l}">{e(ui[l]["langName"])}</a>' for l in CODES)
+langlinks = ''.join(f'<a href="?lang={l}" hreflang="{l}" lang="{l}">{e(ui[l]["langName"])}</a>' for l in CODES)
 jsonld = json.dumps({
     '@context': 'https://schema.org', '@type': 'MobileApplication',
     'name': en['name'], 'alternateName': data['ko']['name'], 'description': en['short'],
